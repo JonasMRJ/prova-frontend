@@ -1,0 +1,53 @@
+body {
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvAvppqEYI1tGQxeeeh-cxaDNVL2SaUzst2X6aS-32xLbuVfRjxQVE2J8f&s=10);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center center;
+    background-size: cover;
+}
+
+#main_title {
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+}
+
+#main_text {
+    border-style: solid;
+    border-radius: 15px;
+    padding: 10px;
+
+    background-color: rgba(0, 255, 255, 0.162);
+    
+
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+#tungtung {
+    width: 200px;
+    position: relative;
+    left: 650px;
+}
+
+#second_text {
+    border-style: solid;
+    border-radius: 15px;
+    padding: 10px;
+
+    background-color: rgba(0, 255, 255, 0.162);
+
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+#second_text a {
+    text-decoration: none;
+}
+
+a {
+    text-decoration: none;
+}
